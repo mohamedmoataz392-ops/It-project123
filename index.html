@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal Course Organizer — Track, manage, and organize your academic courses in one place." />
+  <title>Home — Personal Course Organizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+
+      <a href="index.html" class="logo">
+        <div class="logo-mark">📚</div>
+        <div class="logo-wordmark">
+          <strong>CourseOrg</strong>
+          <span>Personal Planner</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="my-courses.html">My Courses</a></li>
+          <li><a href="add-course.html">Add Course</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="home-hero">
+      <div class="container">
+
+        <div class="hero-text">
+          <div class="hero-eyebrow">Academic Year 2024–2025</div>
+          <h1>
+            Organize Your<br>
+            <em>Courses,</em><br>
+            Stay on Track.
+          </h1>
+          <p>
+            A clean, personal space to manage every course you're enrolled in —
+            track credit hours, instructors, and progress all in one dashboard.
+          </p>
+          <div class="btn-row">
+            <a href="my-courses.html" class="btn btn--primary btn--lg">View My Courses</a>
+            <a href="add-course.html" class="btn btn--ghost btn--lg">+ Add New Course</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <span class="hero-card-title">Semester Overview</span>
+              <span class="hero-card-badge">● Active</span>
+            </div>
+            <div class="stat-grid">
+              <div class="stat-box">
+                <div class="num">6</div>
+                <div class="label">Courses</div>
+              </div>
+              <div class="stat-box">
+                <div class="num">18</div>
+                <div class="label">Credit Hrs</div>
+              </div>
+              <div class="stat-box">
+                <div class="num">3</div>
+                <div class="label">Completed</div>
+              </div>
+            </div>
+            <div class="mini-course-list">
+              <div class="mini-course">
+                <div class="mini-dot" style="background:#c8782a;"></div>
+                <span class="mini-name">Data Structures &amp; Algorithms</span>
+                <span class="mini-hr">3 hrs</span>
+              </div>
+              <div class="mini-course">
+                <div class="mini-dot" style="background:#2e7d52;"></div>
+                <span class="mini-name">Database Management Systems</span>
+                <span class="mini-hr">3 hrs</span>
+              </div>
+              <div class="mini-course">
+                <div class="mini-dot" style="background:#163354;"></div>
+                <span class="mini-name">Web Development Fundamentals</span>
+                <span class="mini-hr">3 hrs</span>
+              </div>
+              <div class="mini-course">
+                <div class="mini-dot" style="background:#8a9fb5;"></div>
+                <span class="mini-name">Operating Systems</span>
+                <span class="mini-hr">3 hrs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div class="container">
+        <div class="stats-row">
+          <div class="stat-cell">
+            <div class="big-num">6</div>
+            <div class="big-label">Active Courses</div>
+          </div>
+          <div class="stat-cell">
+            <div class="big-num">18</div>
+            <div class="big-label">Credit Hours</div>
+          </div>
+          <div class="stat-cell">
+            <div class="big-num">4</div>
+            <div class="big-label">Instructors</div>
+          </div>
+          <div class="stat-cell">
+            <div class="big-num">3</div>
+            <div class="big-label">Completed</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+
+        <div class="section-label">Why CourseOrg?</div>
+        <h2 class="section-title">Everything you need<br>to stay organized.</h2>
+        <p class="section-subtitle">
+          Built for students who want a clear, simple way to manage their semester.
+        </p>
+
+        <div class="features-grid">
+
+          <div class="feature-card">
+            <div class="feature-icon">📋</div>
+            <h3>Course Table</h3>
+            <p>
+              View all your enrolled courses at a glance. See instructor names,
+              credit hours, and current status in a clean, sortable table.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">➕</div>
+            <h3>Add New Courses</h3>
+            <p>
+              Quickly add any new course to your schedule using a structured form —
+              with fields for name, lecturer, credit hours, and personal notes.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>Credit Hour Tracking</h3>
+            <p>
+              Monitor your total registered credit hours per semester so you always
+              know your workload at a glance.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🗒️</div>
+            <h3>Personal Notes</h3>
+            <p>
+              Attach private notes to each course — reminders, office hours,
+              textbook references, or anything that helps you stay on top of things.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📱</div>
+            <h3>Fully Responsive</h3>
+            <p>
+              Works seamlessly on your phone, tablet, or desktop. Access your
+              course schedule from any device, anywhere on campus.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">✉️</div>
+            <h3>Get in Touch</h3>
+            <p>
+              Have a question or suggestion? Use the Contact page to send a
+              message directly through the site's built-in form.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="page-hero" style="border-radius: 20px; padding: 52px 48px;">
+          <h2 style="font-size: clamp(1.6rem, 3vw, 2.4rem); color: #fff; margin-bottom: 12px;">
+            Ready to organize your semester?
+          </h2>
+          <p style="color: rgba(255,255,255,0.52); margin-bottom: 28px; font-size: 1rem;">
+            Start by adding your first course — it only takes a minute.
+          </p>
+          <div class="btn-row">
+            <a href="add-course.html" class="btn btn--primary">Add Your First Course</a>
+            <a href="my-courses.html" class="btn btn--ghost">Browse Courses</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-mark">📚</div>
+            <div class="logo-wordmark">
+              <strong>CourseOrg</strong>
+              <span>Personal Planner</span>
+            </div>
+          </a>
+          <p>
+            A personal academic tool built to help students organize their
+            courses, track credit hours, and stay focused throughout the semester.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="my-courses.html">My Courses</a></li>
+            <li><a href="add-course.html">Add Course</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="my-courses.html">Course Table</a></li>
+            <li><a href="add-course.html">New Entry Form</a></li>
+            <li><a href="contact.html">Send a Message</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CourseOrg — Personal Course Organizer. All rights reserved.</p>
+        <p>Built with HTML, CSS &amp; care.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const nav    = document.getElementById('mainNav');
+
+    toggle.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('open');
+      toggle.classList.toggle('open', isOpen);
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', false);
+      });
+    });
+  </script>
+
+</body>
+</html>

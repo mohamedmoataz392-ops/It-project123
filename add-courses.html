@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Add Course — Add a new course to your personal course organizer." />
+  <title>Add Course — Personal Course Organizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+
+      <a href="index.html" class="logo">
+        <div class="logo-mark">📚</div>
+        <div class="logo-wordmark">
+          <strong>CourseOrg</strong>
+          <span>Personal Planner</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="my-courses.html">My Courses</a></li>
+          <li><a href="add-course.html" class="active">Add Course</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>›</span>
+          <span>Add Course</span>
+        </nav>
+        <h1>Add a New <em>Course</em></h1>
+        <p>Fill in the details below to add a course to your organizer.</p>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <div class="container">
+        <div class="form-layout">
+
+          <div class="form-card">
+            <h2>Course Details</h2>
+            <p>All fields marked with <strong style="color:var(--clr-danger);">*</strong> are required.</p>
+
+            <form id="addCourseForm" novalidate>
+
+              <div class="form-grid">
+
+                <div class="form-field form-field--full">
+                  <label for="courseName">
+                    Course Name <span class="required">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="courseName"
+                    name="courseName"
+                    placeholder="e.g. Data Structures & Algorithms"
+                    autocomplete="off"
+                    required
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="courseCode">
+                    Course Code <span class="required">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="courseCode"
+                    name="courseCode"
+                    placeholder="e.g. CS 301"
+                    autocomplete="off"
+                    required
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="department">Department</label>
+                  <select id="department" name="department">
+                    <option value="" disabled selected>Select department…</option>
+                    <option value="cs">Computer Science</option>
+                    <option value="math">Mathematics</option>
+                    <option value="eng">Engineering</option>
+                    <option value="phys">Physics</option>
+                    <option value="bus">Business</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="form-field form-field--full">
+                  <label for="instructor">
+                    Instructor / Lecturer <span class="required">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="instructor"
+                    name="instructor"
+                    placeholder="e.g. Dr. Ahmed Hassan"
+                    autocomplete="off"
+                    required
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="creditHours">
+                    Credit Hours <span class="required">*</span>
+                  </label>
+                  <select id="creditHours" name="creditHours" required>
+                    <option value="" disabled selected>Select hours…</option>
+                    <option value="1">1 hour</option>
+                    <option value="2">2 hours</option>
+                    <option value="3">3 hours</option>
+                    <option value="4">4 hours</option>
+                    <option value="5">5 hours</option>
+                    <option value="6">6 hours</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="status">Course Status</label>
+                  <select id="status" name="status">
+                    <option value="" disabled selected>Select status…</option>
+                    <option value="active">In Progress</option>
+                    <option value="pending">Pending Lab</option>
+                    <option value="completed">Completed</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="scheduleDays">
+                    Schedule Days <span class="hint">(optional)</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="scheduleDays"
+                    name="scheduleDays"
+                    placeholder="e.g. Sun / Tue"
+                    autocomplete="off"
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="scheduleTime">
+                    Class Time <span class="hint">(optional)</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="scheduleTime"
+                    name="scheduleTime"
+                    placeholder="e.g. 10:00 AM"
+                    autocomplete="off"
+                  />
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="notes">
+                    Notes <span class="hint">(optional)</span>
+                  </label>
+                  <textarea
+                    id="notes"
+                    name="notes"
+                    rows="4"
+                    placeholder="Any reminders, textbook info, office hours, or personal notes about this course…"
+                  ></textarea>
+                </div>
+
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn--primary btn--lg">
+                  Save Course
+                </button>
+                <button type="reset" class="btn btn--solid btn--lg">
+                  Clear Form
+                </button>
+                <a href="my-courses.html" class="btn btn--outline btn--lg">
+                  View All Courses
+                </a>
+              </div>
+
+              <div id="successMsg" class="alert alert--success" style="display:none; margin-top:20px;">
+                <span>✅</span>
+                <span>
+                  Course has been saved successfully!
+                  <a href="my-courses.html" style="color: var(--clr-success); text-decoration: underline; margin-left: 6px;">View My Courses →</a>
+                </span>
+              </div>
+
+              <div id="errorMsg" class="alert" style="display:none; margin-top:20px; background: rgba(192,57,43,0.08); border: 1px solid rgba(192,57,43,0.20); color: var(--clr-danger);">
+                <span>⚠️</span>
+                <span id="errorText">Please fill in all required fields before saving.</span>
+              </div>
+
+            </form>
+          </div>
+
+          <aside class="side-card">
+            <h3>💡 Filling Tips</h3>
+            <p>A few quick pointers to help you fill this form correctly.</p>
+
+            <div class="tip-list">
+
+              <div class="tip-item">
+                <div class="tip-icon">📖</div>
+                <span>
+                  Use the <strong>official course name</strong> as it appears in
+                  your university portal or syllabus.
+                </span>
+              </div>
+
+              <div class="tip-item">
+                <div class="tip-icon">🔢</div>
+                <span>
+                  Double-check the <strong>credit hours</strong> — they determine
+                  your total semester workload.
+                </span>
+              </div>
+
+              <div class="tip-item">
+                <div class="tip-icon">👨‍🏫</div>
+                <span>
+                  Include the instructor's <strong>title</strong> (Dr. / Prof. / Eng.)
+                  for easy reference later.
+                </span>
+              </div>
+
+              <div class="tip-item">
+                <div class="tip-icon">🗒️</div>
+                <span>
+                  Use the Notes field for <strong>reminders</strong> like exam dates,
+                  lab requirements, or textbook names.
+                </span>
+              </div>
+
+              <div class="tip-item">
+                <div class="tip-icon">📅</div>
+                <span>
+                  Add schedule details so you can spot <strong>conflicts</strong>
+                  with other courses quickly.
+                </span>
+              </div>
+
+            </div>
+
+            <hr class="divider" />
+
+            <p style="font-size: var(--fs-xs); color: var(--clr-text-muted); line-height: 1.7;">
+              After saving, you can view the course in the
+              <a href="my-courses.html" style="color: var(--clr-accent);">My Courses</a> table.
+            </p>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-mark">📚</div>
+            <div class="logo-wordmark">
+              <strong>CourseOrg</strong>
+              <span>Personal Planner</span>
+            </div>
+          </a>
+          <p>
+            A personal academic tool built to help students organize their
+            courses, track credit hours, and stay focused throughout the semester.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="my-courses.html">My Courses</a></li>
+            <li><a href="add-course.html">Add Course</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="my-courses.html">Course Table</a></li>
+            <li><a href="add-course.html">New Entry Form</a></li>
+            <li><a href="contact.html">Send a Message</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CourseOrg — Personal Course Organizer. All rights reserved.</p>
+        <p>Built with HTML, CSS &amp; care.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const nav    = document.getElementById('mainNav');
+
+    toggle.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('open');
+      toggle.classList.toggle('open', isOpen);
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', false);
+      });
+    });
+
+    const form       = document.getElementById('addCourseForm');
+    const successMsg = document.getElementById('successMsg');
+    const errorMsg   = document.getElementById('errorMsg');
+    const errorText  = document.getElementById('errorText');
+
+    const REQUIRED = ['courseName', 'courseCode', 'instructor', 'creditHours'];
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      successMsg.style.display = 'none';
+      errorMsg.style.display   = 'none';
+
+      let missing = [];
+      REQUIRED.forEach(id => {
+        const field = document.getElementById(id);
+        if (!field.value.trim()) {
+          field.style.borderColor = 'var(--clr-danger)';
+          field.style.boxShadow   = '0 0 0 3px rgba(192,57,43,0.12)';
+          missing.push(field.previousElementSibling.textContent.replace('*','').trim());
+        } else {
+          field.style.borderColor = '';
+          field.style.boxShadow   = '';
+        }
+      });
+
+      if (missing.length > 0) {
+        errorText.textContent = 'Please fill in: ' + missing.join(', ') + '.';
+        errorMsg.style.display = 'flex';
+        errorMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        return;
+      }
+
+      successMsg.style.display = 'flex';
+      successMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      form.reset();
+      
+      REQUIRED.forEach(id => {
+        const field = document.getElementById(id);
+        field.style.borderColor = '';
+        field.style.boxShadow   = '';
+      });
+    });
+
+    REQUIRED.forEach(id => {
+      const field = document.getElementById(id);
+      field.addEventListener('input', () => {
+        field.style.borderColor = '';
+        field.style.boxShadow   = '';
+        errorMsg.style.display  = 'none';
+      });
+    });
+
+    form.addEventListener('reset', () => {
+      successMsg.style.display = 'none';
+      errorMsg.style.display   = 'none';
+      REQUIRED.forEach(id => {
+        const field = document.getElementById(id);
+        field.style.borderColor = '';
+        field.style.boxShadow   = '';
+      });
+    });
+  </script>
+
+</body>
+</html>

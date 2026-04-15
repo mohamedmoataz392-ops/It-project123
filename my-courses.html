@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="My Courses — View all enrolled courses, credit hours, instructors and status." />
+  <title>My Courses — Personal Course Organizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+
+      <a href="index.html" class="logo">
+        <div class="logo-mark">📚</div>
+        <div class="logo-wordmark">
+          <strong>CourseOrg</strong>
+          <span>Personal Planner</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="my-courses.html" class="active">My Courses</a></li>
+          <li><a href="add-course.html">Add Course</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>›</span>
+          <span>My Courses</span>
+        </nav>
+        <h1>My <em>Courses</em></h1>
+        <p>All your enrolled courses for the current semester, in one place.</p>
+      </div>
+    </section>
+
+    <section class="courses-section">
+      <div class="container">
+
+        <div class="courses-toolbar">
+          <p class="courses-count">
+            Showing <strong>6 courses</strong> — Total credit hours: <strong>18</strong>
+          </p>
+          <a href="add-course.html" class="btn btn--primary btn--sm">+ Add New Course</a>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Course Name</th>
+                <th>Instructor</th>
+                <th>Credit Hours</th>
+                <th>Schedule</th>
+                <th>Status</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+
+              <tr>
+                <td class="td-num">01</td>
+                <td class="td-course">
+                  <strong>Data Structures &amp; Algorithms</strong>
+                  <span>CS 301</span>
+                </td>
+                <td>Dr. Ahmed Hassan</td>
+                <td class="td-hours">
+                  <span class="hours-badge">3 hrs</span>
+                </td>
+                <td>Sun / Tue — 10:00 AM</td>
+                <td>
+                  <span class="status-badge status--active">In Progress</span>
+                </td>
+                <td class="td-notes">Focus on Big-O notation. Midterm is Week 8.</td>
+              </tr>
+
+              <tr>
+                <td class="td-num">02</td>
+                <td class="td-course">
+                  <strong>Database Management Systems</strong>
+                  <span>CS 312</span>
+                </td>
+                <td>Dr. Sara Mostafa</td>
+                <td class="td-hours">
+                  <span class="hours-badge">3 hrs</span>
+                </td>
+                <td>Mon / Wed — 12:00 PM</td>
+                <td>
+                  <span class="status-badge status--active">In Progress</span>
+                </td>
+                <td class="td-notes">SQL project due Week 11. Cover normalization forms.</td>
+              </tr>
+
+              <tr>
+                <td class="td-num">03</td>
+                <td class="td-course">
+                  <strong>Web Development Fundamentals</strong>
+                  <span>CS 325</span>
+                </td>
+                <td>Eng. Omar Khalil</td>
+                <td class="td-hours">
+                  <span class="hours-badge">3 hrs</span>
+                </td>
+                <td>Sun / Thu — 2:00 PM</td>
+                <td>
+                  <span class="status-badge status--active">In Progress</span>
+                </td>
+                <td class="td-notes">HTML, CSS, JS — final project is a full website.</td>
+              </tr>
+
+              <tr>
+                <td class="td-num">04</td>
+                <td class="td-course">
+                  <strong>Operating Systems</strong>
+                  <span>CS 340</span>
+                </td>
+                <td>Dr. Laila Ibrahim</td>
+                <td class="td-hours">
+                  <span class="hours-badge">3 hrs</span>
+                </td>
+                <td>Tue / Thu — 9:00 AM</td>
+                <td>
+                  <span class="status-badge status--pending">Pending Lab</span>
+                </td>
+                <td class="td-notes">Lab assignment on process scheduling pending submission.</td>
+              </tr>
+
+              <tr>
+                <td class="td-num">05</td>
+                <td class="td-course">
+                  <strong>Discrete Mathematics</strong>
+                  <span>MATH 210</span>
+                </td>
+                <td>Dr. Youssef Ramzy</td>
+                <td class="td-hours">
+                  <span class="hours-badge">3 hrs</span>
+                </td>
+                <td>Mon / Wed — 8:00 AM</td>
+                <td>
+                  <span class="status-badge status--completed">Completed</span>
+                </td>
+                <td class="td-notes">Final exam passed. Grade: A. No further action needed.</td>
+              </tr>
+
+              <tr>
+                <td class="td-num">06</td>
+                <td class="td-course">
+                  <strong>Software Engineering Principles</strong>
+                  <span>CS 350</span>
+                </td>
+                <td>Dr. Mona Adel</td>
+                <td class="td-hours">
+                  <span class="hours-badge">3 hrs</span>
+                </td>
+                <td>Wed / Sat — 11:00 AM</td>
+                <td>
+                  <span class="status-badge status--active">In Progress</span>
+                </td>
+                <td class="td-notes">Group project milestone 2 due end of month.</td>
+              </tr>
+
+            </tbody>
+          </table>
+        </div>
+        <div style="margin-top: 32px; display: flex; gap: 16px; flex-wrap: wrap;">
+          <div class="alert alert--info" style="flex:1; min-width: 220px;">
+            <span>📌</span>
+            <span>
+              <strong>4 courses</strong> are currently in progress.
+              Keep up the momentum — you're doing great!
+            </span>
+          </div>
+          <div class="alert alert--success" style="flex:1; min-width: 220px;">
+            <span>✅</span>
+            <span>
+              <strong>1 course</strong> has been completed this semester.
+              Well done!
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-mark">📚</div>
+            <div class="logo-wordmark">
+              <strong>CourseOrg</strong>
+              <span>Personal Planner</span>
+            </div>
+          </a>
+          <p>
+            A personal academic tool built to help students organize their
+            courses, track credit hours, and stay focused throughout the semester.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="my-courses.html">My Courses</a></li>
+            <li><a href="add-course.html">Add Course</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="my-courses.html">Course Table</a></li>
+            <li><a href="add-course.html">New Entry Form</a></li>
+            <li><a href="contact.html">Send a Message</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CourseOrg — Personal Course Organizer. All rights reserved.</p>
+        <p>Built with HTML, CSS &amp; care.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const nav    = document.getElementById('mainNav');
+
+    toggle.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('open');
+      toggle.classList.toggle('open', isOpen);
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', false);
+      });
+    });
+  </script>
+
+</body>
+</html>
